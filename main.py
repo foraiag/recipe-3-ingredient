@@ -2,10 +2,7 @@
 
 import os
 
-LINE = (
-    "Brown butter until nutty, whisk in miso, fold through "
-    "barely-set scrambled eggs — salty, silky, tastes like a $28 hotel brunch."
-)
+LINE = "Whisk miso into nutty brown butter, fold through barely-set scrambled eggs — salty, silky, three ingredients, tastes like room service."
 MAX_CHARS = 160
 
 
